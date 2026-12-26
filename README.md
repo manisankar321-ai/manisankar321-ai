@@ -1,4 +1,4 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a0533,50:7c3aed,100:ec4899&height=210&section=header&text=Mani%20Sankar%20Pillalamarri&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Aspiring%20Software%20Developer%20%7C%20React%2C%20Python%2C%20FastAPI%2C%20AI%20Automation&descAlignY=61&descSize=16" alt="Mani Sankar Pillalamarri — Aspiring Software Developer | React, Python, FastAPI, AI Automation" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0221,50:5b21b6,100:06b6d4&height=210&section=header&text=Mani%20Sankar%20Pillalamarri&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Aspiring%20Software%20Developer%20%7C%20React%2C%20Python%2C%20FastAPI%2C%20AI%20Automation&descAlignY=61&descSize=16" alt="Mani Sankar Pillalamarri — Aspiring Software Developer | React, Python, FastAPI, AI Automation" />
 
 ### Hey there, I'm Mani 👋
 
@@ -9,7 +9,7 @@ Building responsive web applications, REST APIs and AI-powered automation tools.
 [![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github)](https://github.com/manisankar321-ai)
 [![Email](https://img.shields.io/badge/Email-Connect-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:manisankarp630@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/mani-sankar-pillalamarri-281092301/)
-![Profile views](https://komarev.com/ghpvc/?username=manisankar321-ai&style=for-the-badge&color=7c3aed)
+![Profile views](https://komarev.com/ghpvc/?username=manisankar321-ai&style=for-the-badge&color=5b21b6)
 
 ## 👨‍💻 About Me
 
@@ -73,4 +73,4 @@ I'm interested in **internships and fresher software developer opportunities** i
 
 *Build thoughtfully. Test carefully. Keep improving.*
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:ec4899,100:1a0533&height=110&section=footer" alt="" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,100:0d0221&height=110&section=footer" alt="" />
