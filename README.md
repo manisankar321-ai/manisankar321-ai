@@ -21,6 +21,7 @@ Building responsive web applications, REST APIs and AI-powered automation tools.
 
 ## ⭐ Selected Work
 
+- **[Automatic Job Apply Agent](https://github.com/manisankar321-ai/automatic-job-apply-agent)** — AI-powered multi-portal job application automation agent — Python, Playwright, Gemini/Groq AI, SMTP confirmations.
 - **[ShopStack](https://github.com/manisankar321-ai/Ecommerce-project)** — Django e-commerce application with product catalogue, cart, orders and JSON API endpoints.
 - **[Finance Dashboard](https://github.com/manisankar321-ai/Finance-Dashboard)** — TypeScript + Vite + Tailwind CSS dashboard for visualising financial data.
 - **[IPO Central](https://github.com/manisankar321-ai/bluestock)** — TypeScript web application for tracking IPOs.
@@ -30,7 +31,7 @@ Building responsive web applications, REST APIs and AI-powered automation tools.
 
 - **3 internships** — Software Development Engineer Intern at Bluestock Fintech, Web Development Intern at Cognifyz Technologies, Front-End Development Intern at Saiket Systems
 - **Certifications** — HackerRank Python (Basic) and Problem Solving (Intermediate); CodeChef Python Programming and Practice Python
-- **4 pinned repositories** showcasing e-commerce, dashboard, fintech and real-time collaboration projects
+- **5 pinned repositories** showcasing e-commerce, dashboard, fintech and real-time collaboration projects
 - 🎓 **2027 B.Tech ECE** final-year student, open to internships and fresher software roles
 
 ## 🧰 Technical Toolkit
@@ -44,6 +45,7 @@ Building responsive web applications, REST APIs and AI-powered automation tools.
 
 | Project | Description | Stack |
 | --- | --- | --- |
+| **[Automatic Job Apply Agent](https://github.com/manisankar321-ai/automatic-job-apply-agent)** | AI-powered multi-portal job application automation agent. | Python · Playwright · Gemini/Groq · SMTP |
 | **[ShopStack](https://github.com/manisankar321-ai/Ecommerce-project)** | E-commerce web application with catalogue, cart, orders and JSON API endpoints. | Python · Django · HTML · CSS |
 | **[Finance Dashboard](https://github.com/manisankar321-ai/Finance-Dashboard)** | Dashboard for visualising financial data. | TypeScript · Vite · Tailwind CSS |
 | **[IPO Central](https://github.com/manisankar321-ai/bluestock)** | Web application for tracking IPOs. | TypeScript · JavaScript |
